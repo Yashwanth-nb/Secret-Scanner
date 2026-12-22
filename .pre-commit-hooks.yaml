@@ -1,0 +1,7 @@
+- id: secretscan
+  name: secretscan
+  description: Block commits that contain leaked secrets
+  entry: secretscan staged
+  language: python
+  pass_filenames: false
+  always_run: true
